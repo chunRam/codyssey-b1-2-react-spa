@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-demo/
+.env
+.env.*
+!.env.example
+.firebase/
+.local/
+*.log
+.DS_Store
+test-results/
+playwright-report/
+firebase-export-*/
